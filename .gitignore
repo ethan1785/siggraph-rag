@@ -53,7 +53,7 @@ backend/venv/
 backend/__pycache__/
 backend/*.pyc
 
-*.json
+#*.json
 *.npz
 # Dependencies
 node_modules/
