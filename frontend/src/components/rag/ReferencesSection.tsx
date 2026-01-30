@@ -7,6 +7,7 @@ interface Source {
   github_link?: string
   video_link?: string
   acm_url?: string
+  abstract_url?: string
 }
 
 interface ReferencesSectionProps {
@@ -103,6 +104,7 @@ export function ReferencesSection({ answer, allSources, isVisible }: ReferencesS
                 if (source.github_link) links.push({ url: source.github_link, label: 'GitHub', color: 'text-green-600' })
                 if (source.video_link) links.push({ url: source.video_link, label: 'Video', color: 'text-red-600' })
                 if (source.acm_url) links.push({ url: source.acm_url, label: 'ACM', color: 'text-purple-600' })
+                if (source.abstract_url) links.push({ url: source.abstract_url, label: 'Abstract', color: 'text-indigo-600' })
 
                 return (
                   <tr 

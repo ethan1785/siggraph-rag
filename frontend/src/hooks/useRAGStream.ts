@@ -21,6 +21,7 @@ interface Source {
   github_link?: string;
   video_link?: string;
   acm_url?: string;
+  abstract_url?: string;
 }
 
 interface UseRAGStreamReturn {
